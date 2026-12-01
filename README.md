@@ -13,3 +13,9 @@ npm start
 ```
 
 you will get some QR code, scan it with Expo Go
+
+---
+
+## ⚠️ Disclaimer
+
+This project is provided for **authorized security testing and educational purposes only**. Use it only against systems you own or have explicit written permission to test. The author accepts no liability for misuse.
